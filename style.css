@@ -1,0 +1,116 @@
+body{
+    background-color: rgb(117, 125, 59);
+    font-family: Arial, Helvetica, sans-serif;
+    animation: bgColorChange 6s infinite alternate;
+}
+
+@keyframes bgColorChange {
+    0%   { background-color: rgb(235, 176, 155); }
+    50%  { background-color: rgb(255, 242, 154); }
+    100% { background-color: rgb(52, 214, 222); }
+}
+
+
+
+
+.cant{
+    min-width: 20%;
+    margin: auto;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 40px;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 7px 7px 10px 1px rgba(0, 0, 0, 0.677);
+}
+
+.watch{
+    width: 100%;
+    align-content: center;
+    text-align: center;
+    font-size: 2.6rem;
+    font-weight: bolder;
+    padding: 20px;
+    letter-spacing: 1px;
+    
+}
+
+button{
+    background-color: rgb(23, 22, 22);
+    color: white;
+    padding: 10px 30px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    letter-spacing: 3px;
+}
+button:hover{
+    background-color: rgb(84, 84, 84);
+}
+button:focus{
+    background-color: rgb(107, 21, 21);
+}
+
+#redbtn{
+    background-color: red;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    box-sizing: border-box;
+    position: relative;
+    right: 200px;
+}
+
+.codebox{
+    border: 1px solid black;
+    width: 30%;
+    margin: auto;
+    margin-top: 30px;
+    height: 500px;
+    background-color: rgb(21, 27, 49);
+    overflow-y: scroll;
+    color: white;
+    border-radius: 10px;
+}
+.codebox img{
+    width: 100%;
+}
+
+
+.heading{
+    width: 30%;
+    margin: auto;
+    margin-top: 10px;
+    text-align: center;
+    letter-spacing: 20px;
+    font-size: 2.3rem;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight:900;
+    padding: 10px;
+    color: rgb(255, 242, 154);
+    background: linear-gradient(to right, #31313e, #1f1f3e);
+    border-radius: 4px;
+}
+
+i{
+    font-size: 1.3rem;
+    font-weight: bolder;
+}
+
+.end{
+    width: 29%;
+    margin: auto;
+    margin-top: 14px;
+    letter-spacing: 2px;
+    font-size: 1rem;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight:900;
+    padding: 10px;
+    color: rgb(255, 242, 154);
+    background: linear-gradient(to right, #31313e, #1f1f3e);
+    border-radius: 4px;
+}
